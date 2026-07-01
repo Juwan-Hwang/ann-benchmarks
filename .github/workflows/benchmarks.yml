@@ -64,6 +64,7 @@ jobs:
           - qdrant
           - qg_ngt
           - qsg_ngt
+          - raven
           - scann
           - sptag
           - tinyknn
